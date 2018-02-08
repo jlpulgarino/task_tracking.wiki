@@ -7,7 +7,7 @@
 <td style="width: 598px;">Esta es una prueba de creaci&oacute;n de la wiki en Github.</td>
 </tr>
 <tr>
-<td style="width: 598px;">[Subpagina](https://github.com/jlpulgarino/task_tracking/wiki/Primera-parte)</td>
+<td style="width: 598px;"><a href="https://github.com/jlpulgarino/task_tracking/wiki/Primera-parte">Subpagina</a></td>
 </tr>
 </tbody>
 </table>
